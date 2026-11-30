@@ -1,8 +1,8 @@
 ﻿<Project Sdk="Microsoft.NET.Sdk">
 
   <PropertyGroup>
-    <TargetFramework>net10.0</TargetFramework>
-    <LangVersion>14</LangVersion>
+    <TargetFramework>net11.0</TargetFramework>
+    <LangVersion>15</LangVersion>
     <ImplicitUsings>enable</ImplicitUsings>
     <Nullable>enable</Nullable>
     <IsPackable>false</IsPackable>
@@ -28,9 +28,9 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <PackageReference Include="Challenge.Generator" Version="2026.9.652.284" />
+    <PackageReference Include="Challenge.Generator" Version="2026.11.714.1099" />
     <PackageReference Include="JetBrains.Annotations" Version="2026.2.0" />
-    <PackageReference Include="JetBrains.ExternalAnnotations" Version="10.2.170" />
+    <PackageReference Include="JetBrains.ExternalAnnotations" Version="10.2.172" />
   </ItemGroup>
 
   <ItemGroup>
