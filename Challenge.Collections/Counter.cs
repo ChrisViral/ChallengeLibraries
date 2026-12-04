@@ -4,6 +4,7 @@ using System.Numerics;
 using System.Runtime.CompilerServices;
 using Challenge.Collections.DebugViews;
 using Challenge.Utils.Extensions.Enumerables;
+using Challenge.Utils.Extensions.Spans;
 using JetBrains.Annotations;
 using ZLinq;
 using ZLinq.Linq;
@@ -194,6 +195,13 @@ public class Counter<TKey, TCount> : IDictionary<TKey, TCount>, IReadOnlyDiction
     /// <param name="values">Values to add</param>
     [MethodImpl(MethodImplOptions.AggressiveInlining)]
     public void AddRange(IEnumerable<TKey> values) => values.ForEach(v => Add(v));
+
+    /// <summary>
+    /// Adds a range of values to the Counter
+    /// </summary>
+    /// <param name="values">Values to add</param>
+    [MethodImpl(MethodImplOptions.AggressiveInlining)]
+    public void AddRange(params ReadOnlySpan<TKey> values) => values.ForEach(v => Add(v));
 
     /// <inheritdoc cref="ICollection{T}.Clear"/>
     [MethodImpl(MethodImplOptions.AggressiveInlining)]
